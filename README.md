@@ -35,7 +35,7 @@ The project is organized into separate HTML pages for better maintainability and
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/yourusername/portfolio-website.git](https://github.com/yourusername/portfolio-website.git
+   git clone https://github.com/IshaMahadev/Portfolio_version_1
    ```
 2. Navigate to the project folder
    ```bash
